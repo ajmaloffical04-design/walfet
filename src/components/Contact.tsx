@@ -24,16 +24,30 @@ export default function Contact() {
     e.preventDefault();
     setFormState("submitting");
 
-    // Simulate server side email API handling
-    setTimeout(() => {
-      setFormState("success");
-      setFormData({
-        name: "",
-        email: "",
-        type: "",
-        message: "",
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/ajmaloffical04@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify(formData),
       });
-    }, 1500);
+
+      if (response.ok) {
+        setFormState("success");
+        setFormData({
+          name: "",
+          email: "",
+          type: "",
+          message: "",
+        });
+      } else {
+        setFormState("error");
+      }
+    } catch {
+      setFormState("error");
+    }
   };
 
   return (
@@ -170,6 +184,13 @@ export default function Contact() {
                       className="mt-2 w-full rounded-md border border-border bg-transparent p-3 text-sm font-medium text-ink-strong focus:border-ink-strong focus:outline-none focus:ring-1 focus:ring-ink-strong transition-colors resize-y"
                     />
                   </div>
+
+                  {/* Error Message */}
+                  {formState === "error" && (
+                    <p className="text-sm font-medium text-red-600">
+                      Something went wrong while sending your message. Please try again.
+                    </p>
+                  )}
 
                   {/* Submit Button */}
                   <button
