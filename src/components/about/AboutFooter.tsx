@@ -21,7 +21,7 @@ export default function AboutFooter() {
           <div className="flex gap-16 md:gap-24">
             <div className="flex flex-col gap-4">
               <a href="/#services" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Services</a>
-              <a href="/work" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Work</a>
+              {/* <a href="/work" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Work</a> */}
               <a href="/about" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">About</a>
             </div>
             <div className="flex flex-col gap-4">
