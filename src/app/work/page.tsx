@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import { Star, Clock, Calendar, Play, ChevronLeft, ChevronRight } from "lucide-react";
 import { Inter } from "next/font/google";
 import WorkGallery from "@/components/work/WorkGallery";
+import WorkTestimonials from "@/components/work/WorkTestimonials";
 import AgentScanCarousel from "@/components/AgentScanCarousel";
 import AboutBottomNav from "@/components/about/AboutBottomNav";
 
@@ -107,6 +108,8 @@ export default function WorkPage() {
       <AgentScanCarousel />
 
       <WorkGallery />
+
+      <WorkTestimonials />
 
       <Footer />
 
