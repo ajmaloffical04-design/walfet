@@ -8,6 +8,7 @@ import WorkProcess from "@/components/work/WorkProcess";
 import ProjectsWeDeliver from "@/components/work/ProjectsWeDeliver";
 import Capabilities from "@/components/Capabilities";
 import Clients from "@/components/Clients";
+import WorkTestimonials from "@/components/work/WorkTestimonials";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -56,6 +57,10 @@ export default function Home() {
 
         <Suspense fallback={<SectionSkeleton />}>
           <Clients />
+        </Suspense>
+
+        <Suspense fallback={<SectionSkeleton />}>
+          <WorkTestimonials />
         </Suspense>
 
         <Suspense fallback={<SectionSkeleton />}>
