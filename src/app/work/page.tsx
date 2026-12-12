@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import { Star, Clock, Calendar, Play, ChevronLeft, ChevronRight } from "lucide-react";
 import { Inter } from "next/font/google";
 import WorkGallery from "@/components/work/WorkGallery";
+import AgentScanCarousel from "@/components/AgentScanCarousel";
 import AboutBottomNav from "@/components/about/AboutBottomNav";
 
 const inter = Inter({ subsets: ["latin"], weight: ["300", "400", "500", "700"] });
@@ -102,6 +103,8 @@ export default function WorkPage() {
           </div>
         </div>
       </section>
+
+      <AgentScanCarousel />
 
       <WorkGallery />
 

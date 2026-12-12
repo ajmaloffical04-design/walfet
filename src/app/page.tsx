@@ -1,6 +1,7 @@
 import React, { Suspense } from "react";
 import SchemaOrg from "@/components/SchemaOrg";
 import Hero from "@/components/Hero";
+import AgentScanCarousel from "@/components/AgentScanCarousel";
 import WebDevelopment from "@/components/WebDevelopment";
 import Services from "@/components/Services";
 import WorkProcess from "@/components/work/WorkProcess";
@@ -31,6 +32,7 @@ export default function Home() {
         {/* Above-the-fold — renders immediately, no Suspense */}
         <Hero />
 
+        <AgentScanCarousel />
 
         <Suspense fallback={<SectionSkeleton />}>
           <WebDevelopment />
