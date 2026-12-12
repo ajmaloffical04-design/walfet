@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Logo } from "./Logo";
 import MobileMenuButton from "./MobileMenuButton";
+import HeroVideo from "./HeroVideo";
 import { 
   Monitor, 
   ShoppingCart, 
@@ -72,15 +73,7 @@ export default function Hero() {
       {/* Video Hero */}
       <figure className="w-full mt-24 md:mt-0 aspect-video md:aspect-auto md:h-screen relative mb-10 md:mb-16">
         <div className="w-full h-full rounded-none overflow-hidden relative">
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            className="absolute inset-0 w-full h-full object-cover scale-[1.05] md:scale-100"
-            src="/assets/walfetvideohero.MP4"
-          />
+          <HeroVideo />
         </div>
       </figure>
 
