@@ -16,6 +16,14 @@
     "isLong": true
   },
   {
+    "id": 23,
+    "categoryId": "e-commerce",
+    "title": "INTIME",
+    "description": "Luxury watch & connected horology e-commerce platform.",
+    "image": "/assets/work-intime.jpg",
+    "isLong": true
+  },
+  {
     "id": 19,
     "categoryId": "corporate",
     "title": "The Art of Documentary",
@@ -37,14 +45,6 @@
     "title": "RISE Running",
     "description": "Performance tracking & running analytics web app.",
     "image": "/assets/work-rise-app.jpg",
-    "isLong": true
-  },
-  {
-    "id": 23,
-    "categoryId": "e-commerce",
-    "title": "INTIME",
-    "description": "Luxury watch & connected horology e-commerce platform.",
-    "image": "/assets/work-intime.jpg",
     "isLong": true
   },
   {
@@ -77,7 +77,10 @@
     "title": "Cafe Grind",
     "description": "Healthy food ordering website & mobile app experience.",
     "image": "/assets/work-cafegrind-1.jpg",
-    "slides": ["/assets/work-cafegrind-1.jpg", "/assets/work-cafegrind-2.jpg"],
+    "slides": [
+      "/assets/work-cafegrind-1.jpg",
+      "/assets/work-cafegrind-2.jpg"
+    ],
     "isLong": false
   },
   {
