@@ -73,10 +73,20 @@ export default function AdminPage() {
       formData.append("isLong", String(isLong));
 
       const res = await fetch("/api/work", { method: "POST", body: formData });
-      const data = (await res.json()) as { projects?: WorkProjectItem[]; error?: string };
+      const rawText = await res.text();
+      let data: { projects?: WorkProjectItem[]; error?: string } = {};
+      try {
+        data = JSON.parse(rawText) as { projects?: WorkProjectItem[]; error?: string };
+      } catch {
+        // Non-JSON response (e.g. 413 Payload Too Large on Vercel)
+      }
 
       if (!res.ok || !data.projects) {
-        setMessage({ type: "err", text: data.error || "Upload failed." });
+        const errMsg =
+          res.status === 413
+            ? "File is too large (max 4.5 MB on Vercel). Please compress the image/video and try again."
+            : data.error || `Upload failed (HTTP ${res.status}).`;
+        setMessage({ type: "err", text: errMsg });
       } else {
         setProjects(data.projects);
         setFile(null);
