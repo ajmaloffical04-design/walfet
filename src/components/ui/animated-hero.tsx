@@ -32,11 +32,11 @@ function Hero() {
   return (
     <section className="w-full bg-white text-ink-strong">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
-        <div className="flex flex-col items-center justify-center gap-6 sm:gap-8 py-14 sm:py-20 lg:py-28">
+        <div className="flex flex-col items-center justify-center gap-6 sm:gap-8 pt-36 pb-12 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-24">
           <div className="flex flex-col items-center gap-4 sm:gap-5 w-full">
-            <h1 className="text-[34px] sm:text-5xl md:text-6xl lg:text-7xl max-w-3xl tracking-tight text-center font-normal leading-[1.12] text-ink-strong">
+            <h1 className="text-[32px] sm:text-5xl md:text-6xl lg:text-7xl max-w-3xl tracking-tight text-center font-normal leading-[1.15] text-ink-strong">
               <span className="block text-ink/75">Selected work across</span>
-              <span className="relative flex w-full justify-center overflow-hidden text-center h-[1.3em] mt-1 sm:mt-2">
+              <span className="relative flex w-full items-center justify-center overflow-hidden text-center h-[1.45em] mt-1 sm:mt-2">
                 {titles.map((title, index) => (
                   <motion.span
                     key={title}
