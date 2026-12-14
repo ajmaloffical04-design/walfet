@@ -30,7 +30,7 @@ const services = [
 
 const navLinks = [
   { label: "Services", href: "/service" },
-  // { label: "Work", href: "/work" },
+  { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

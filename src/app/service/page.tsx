@@ -5,6 +5,7 @@ import WebDevelopment from "@/components/WebDevelopment";
 import Services from "@/components/Services";
 import WorkProcess from "@/components/work/WorkProcess";
 import ProjectsWeDeliver from "@/components/work/ProjectsWeDeliver";
+import Contact from "@/components/Contact";
 
 // Lightweight skeleton shown while below-fold sections stream in
 function SectionSkeleton() {
@@ -44,6 +45,10 @@ export default function ServicePage() {
 
         <Suspense fallback={<SectionSkeleton />}>
           <WorkProcess />
+        </Suspense>
+
+        <Suspense fallback={<SectionSkeleton />}>
+          <Contact />
         </Suspense>
       </main>
 

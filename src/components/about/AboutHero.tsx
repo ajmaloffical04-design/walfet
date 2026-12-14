@@ -51,9 +51,9 @@ export default function AboutHero() {
         <AboutButton variant="primary" className="w-full sm:w-auto" href="https://wa.me/917012535190">
           Start a chat
         </AboutButton>
-        {/* <AboutButton variant="secondary" className="w-full sm:w-auto" href="/work">
+        <AboutButton variant="secondary" className="w-full sm:w-auto" href="/work">
           View projects
-        </AboutButton> */}
+        </AboutButton>
       </div>
     </section>
   );

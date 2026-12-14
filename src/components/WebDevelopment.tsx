@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Play } from "lucide-react";
 import Link from "next/link";
 
 export default function WebDevelopment() {
@@ -55,7 +55,7 @@ export default function WebDevelopment() {
               </span>
               Start a Project
             </Link>
-            {/* <Link
+            <Link
               href="/work"
               className="inline-flex items-center gap-3 bg-[#1677ff] text-white px-6 py-4 rounded-xl text-[17px] font-semibold transition-transform duration-300 hover:-translate-y-0.5"
             >
@@ -63,7 +63,7 @@ export default function WebDevelopment() {
                 <Play className="w-3.5 h-3.5 fill-current" />
               </span>
               Selected Works
-            </Link> */}
+            </Link>
           </div>
         </div>
       </div>
