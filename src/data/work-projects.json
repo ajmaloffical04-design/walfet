@@ -188,13 +188,5 @@
     "description": "Healthcare, appointment booking & medical specialists platform.",
     "image": "/assets/work-doctors-hospital.jpg",
     "isLong": true
-  },
-  {
-    "id": 1797276475273,
-    "categoryId": "corporate",
-    "title": "7dc06616-0dda-4570-b0ab-ddd7242db46b",
-    "description": "Custom digital product by Walfet.",
-    "image": "/assets/work-7dc06616-0dda-4570-b0ab-ddd7242db46b-1797276472931.webp",
-    "isLong": true
   }
 ]
