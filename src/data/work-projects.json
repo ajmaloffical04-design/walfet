@@ -32,19 +32,19 @@
     "isLong": true
   },
   {
-    "id": 20,
-    "categoryId": "hospitality",
-    "title": "RISE Running",
-    "description": "Performance tracking & running analytics web app.",
-    "image": "/assets/work-rise-app.jpg",
-    "isLong": true
-  },
-  {
     "id": 23,
     "categoryId": "e-commerce",
     "title": "INTIME",
     "description": "Luxury watch & connected horology e-commerce platform.",
     "image": "/assets/work-intime.jpg",
+    "isLong": true
+  },
+  {
+    "id": 20,
+    "categoryId": "hospitality",
+    "title": "RISE Running",
+    "description": "Performance tracking & running analytics web app.",
+    "image": "/assets/work-rise-app.jpg",
     "isLong": true
   },
   {
@@ -97,14 +97,6 @@
     "title": "salato.",
     "description": "Fresh salads & healthy dining ordering web & app platform.",
     "image": "/assets/work-salato.jpg",
-    "isLong": true
-  },
-  {
-    "id": 30,
-    "categoryId": "corporate",
-    "title": "UAC Dubai",
-    "description": "Dubai document clearance, WPS & global visa solutions platform.",
-    "image": "/assets/work-uac-dubai.jpg",
     "isLong": true
   },
   {
