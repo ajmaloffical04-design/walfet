@@ -205,7 +205,7 @@ export default function WorkTestimonials() {
           </p>
         </div>
 
-        <div className="relative flex h-[440px] md:h-[520px] w-full flex-row items-center justify-center overflow-hidden rounded-2xl border border-gray-200/80 bg-white [perspective:300px]">
+        <div className="relative flex h-[440px] md:h-[520px] w-full flex-row items-center justify-center overflow-hidden bg-white [perspective:300px]">
           <div
             className="flex flex-row items-center gap-4"
             style={{
