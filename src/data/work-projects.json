@@ -24,19 +24,19 @@
     "isLong": true
   },
   {
-    "id": 21,
-    "categoryId": "hospitality",
-    "title": "zfit.",
-    "description": "Athletic training, gear & AI biometrics platform.",
-    "image": "/assets/work-zfit.jpg",
-    "isLong": true
-  },
-  {
     "id": 23,
     "categoryId": "e-commerce",
     "title": "INTIME",
     "description": "Luxury watch & connected horology e-commerce platform.",
     "image": "/assets/work-intime.jpg",
+    "isLong": true
+  },
+  {
+    "id": 21,
+    "categoryId": "hospitality",
+    "title": "zfit.",
+    "description": "Athletic training, gear & AI biometrics platform.",
+    "image": "/assets/work-zfit.jpg",
     "isLong": true
   },
   {
