@@ -25,8 +25,8 @@ async function readProjects(): Promise<WorkProjectItem[]> {
 }
 
 async function commitToGitHub(filePathInRepo: string, base64Content: string, message: string) {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) return false;
+  const token = process.env.GITHUB_TOKEN?.trim();
+  if (!token) return { ok: false, error: "Missing GITHUB_TOKEN" };
 
   const url = `https://api.github.com/repos/${GITHUB_REPO}/contents/${filePathInRepo}`;
   let sha: string | undefined;
@@ -35,7 +35,9 @@ async function commitToGitHub(filePathInRepo: string, base64Content: string, mes
     headers: {
       Authorization: `Bearer ${token}`,
       Accept: "application/vnd.github+json",
+      "User-Agent": "walfet-admin",
     },
+    cache: "no-store",
   });
 
   if (existing.ok) {
@@ -49,6 +51,7 @@ async function commitToGitHub(filePathInRepo: string, base64Content: string, mes
       Authorization: `Bearer ${token}`,
       Accept: "application/vnd.github+json",
       "Content-Type": "application/json",
+      "User-Agent": "walfet-admin",
     },
     body: JSON.stringify({
       message,
@@ -58,20 +61,25 @@ async function commitToGitHub(filePathInRepo: string, base64Content: string, mes
     }),
   });
 
-  return res.ok;
+  if (!res.ok) {
+    const errBody = await res.text();
+    return { ok: false, error: `GitHub ${res.status}: ${errBody}` };
+  }
+
+  return { ok: true };
 }
 
 async function saveProjects(projects: WorkProjectItem[], commitMessage: string) {
   const jsonText = JSON.stringify(projects, null, 2) + "\n";
 
   if (process.env.GITHUB_TOKEN) {
-    const ok = await commitToGitHub(
+    const result = await commitToGitHub(
       "src/data/work-projects.json",
       Buffer.from(jsonText, "utf-8").toString("base64"),
       commitMessage
     );
-    if (!ok) {
-      throw new Error("Failed to save projects to GitHub.");
+    if (!result.ok) {
+      throw new Error(result.error || "Failed to save projects to GitHub.");
     }
   }
 
@@ -124,13 +132,16 @@ export async function POST(req: NextRequest) {
     const isVideo = file.type.startsWith("video/") || /\.(mp4|webm|mov)$/i.test(ext);
 
     if (process.env.GITHUB_TOKEN) {
-      const ok = await commitToGitHub(
+      const result = await commitToGitHub(
         `public/assets/${filename}`,
         buffer.toString("base64"),
         `admin: add ${filename}`
       );
-      if (!ok) {
-        return NextResponse.json({ error: "Failed to upload asset to GitHub." }, { status: 500 });
+      if (!result.ok) {
+        return NextResponse.json(
+          { error: result.error || "Failed to upload asset to GitHub." },
+          { status: 500 }
+        );
       }
     }
 
