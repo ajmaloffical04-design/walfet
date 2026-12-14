@@ -1,0 +1,173 @@
+[
+  {
+    "id": 22,
+    "categoryId": "corporate",
+    "title": "Hermes Production",
+    "description": "Autonomous robotics, aerial systems & aerospace platform.",
+    "image": "/assets/work-hermes.jpg",
+    "isLong": true
+  },
+  {
+    "id": 25,
+    "categoryId": "hospitality",
+    "title": "Sukun Oasis",
+    "description": "Luxury desert sanctuary & hospitality booking platform.",
+    "image": "/assets/work-sukun-oasis.jpg",
+    "isLong": true
+  },
+  {
+    "id": 19,
+    "categoryId": "corporate",
+    "title": "The Art of Documentary",
+    "description": "Online filmmaking academy & documentary course platform.",
+    "image": "/assets/work-aod.jpg",
+    "isLong": true
+  },
+  {
+    "id": 21,
+    "categoryId": "hospitality",
+    "title": "zfit.",
+    "description": "Athletic training, gear & AI biometrics platform.",
+    "image": "/assets/work-zfit.jpg",
+    "isLong": true
+  },
+  {
+    "id": 20,
+    "categoryId": "hospitality",
+    "title": "RISE Running",
+    "description": "Performance tracking & running analytics web app.",
+    "image": "/assets/work-rise-app.jpg",
+    "isLong": true
+  },
+  {
+    "id": 23,
+    "categoryId": "e-commerce",
+    "title": "INTIME",
+    "description": "Luxury watch & connected horology e-commerce platform.",
+    "image": "/assets/work-intime.jpg",
+    "isLong": true
+  },
+  {
+    "id": 24,
+    "categoryId": "corporate",
+    "title": "Timber Cubes",
+    "description": "Bespoke interior design & architectural woodwork studio.",
+    "image": "/assets/work-timbercubes.jpg",
+    "isLong": true
+  },
+  {
+    "id": 26,
+    "categoryId": "corporate",
+    "title": "Uventer Events",
+    "description": "Corporate events, ticketing & live calendar platform.",
+    "image": "/assets/work-uventer-events.jpg",
+    "isLong": true
+  },
+  {
+    "id": 7,
+    "categoryId": "e-commerce",
+    "title": "Thahani Organic",
+    "description": "Pure Organic Henna Products E-commerce platform.",
+    "image": "/assets/1stwork.png",
+    "isLong": true
+  },
+  {
+    "id": 16,
+    "categoryId": "hospitality",
+    "title": "Cafe Grind",
+    "description": "Healthy food ordering website & mobile app experience.",
+    "image": "/assets/work-cafegrind-1.jpg",
+    "slides": ["/assets/work-cafegrind-1.jpg", "/assets/work-cafegrind-2.jpg"],
+    "isLong": false
+  },
+  {
+    "id": 14,
+    "categoryId": "corporate",
+    "title": "Interactive Showcase",
+    "description": "Motion-driven web & product experience.",
+    "image": "",
+    "video": "/assets/work-tientrung.mp4",
+    "isLong": false
+  },
+  {
+    "id": 15,
+    "categoryId": "corporate",
+    "title": "UI Aspect Studio",
+    "description": "Modern SaaS & digital product interface.",
+    "image": "",
+    "video": "/assets/work-uiaspect.mp4",
+    "isLong": false
+  },
+  {
+    "id": 18,
+    "categoryId": "corporate",
+    "title": "Build World",
+    "description": "Modern house construction & architecture platform.",
+    "image": "/assets/work-buildworld.jpg",
+    "isLong": true
+  },
+  {
+    "id": 17,
+    "categoryId": "hospitality",
+    "title": "Cosmetology Studio",
+    "description": "Beauty, skincare & cosmetology booking platform.",
+    "image": "/assets/work-cosmetology.jpg",
+    "isLong": true
+  },
+  {
+    "id": 12,
+    "categoryId": "corporate",
+    "title": "Fund",
+    "description": "Lightning-fast crowdfunding & donation platform.",
+    "image": "/assets/work-fund.jpg",
+    "isLong": true
+  },
+  {
+    "id": 13,
+    "categoryId": "hospitality",
+    "title": "Quickfix",
+    "description": "On-demand home & plumbing service platform.",
+    "image": "/assets/work-quickfix.jpg",
+    "isLong": false
+  },
+  {
+    "id": 11,
+    "categoryId": "corporate",
+    "title": "Kultiva",
+    "description": "Agri-Tech & sustainable farming web platform.",
+    "image": "/assets/work-kultiva.jpg",
+    "isLong": true
+  },
+  {
+    "id": 1,
+    "categoryId": "e-commerce",
+    "title": "Nashvogue",
+    "description": "Modern, scalable e-commerce platform for fashion and lifestyle.",
+    "image": "/assets/nashvogue  e-commerce.png",
+    "isLong": true
+  },
+  {
+    "id": 3,
+    "categoryId": "e-commerce",
+    "title": "Regal Avenue",
+    "description": "Regal Avenue exquisite jewelry and engagement rings.",
+    "image": "/assets/regalavenue.png",
+    "isLong": true
+  },
+  {
+    "id": 4,
+    "categoryId": "e-commerce",
+    "title": "Zerci Wear",
+    "description": "Zerci Wear elevated essentials for the modern lifestyle.",
+    "image": "/assets/zerci.png",
+    "isLong": true
+  },
+  {
+    "id": 27,
+    "categoryId": "hospitality",
+    "title": "Doctors Hospital",
+    "description": "Healthcare, appointment booking & medical specialists platform.",
+    "image": "/assets/work-doctors-hospital.jpg",
+    "isLong": true
+  }
+]
