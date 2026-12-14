@@ -84,6 +84,22 @@
     "isLong": false
   },
   {
+    "id": 28,
+    "categoryId": "e-commerce",
+    "title": "Tail Mates",
+    "description": "Pet care, food & accessories e-commerce platform.",
+    "image": "/assets/work-tailmates.webp",
+    "isLong": true
+  },
+  {
+    "id": 29,
+    "categoryId": "hospitality",
+    "title": "salato.",
+    "description": "Fresh salads & healthy dining ordering web & app platform.",
+    "image": "/assets/work-salato.jpg",
+    "isLong": true
+  },
+  {
     "id": 14,
     "categoryId": "corporate",
     "title": "Interactive Showcase",
