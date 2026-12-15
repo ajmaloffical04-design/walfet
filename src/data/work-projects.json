@@ -1,5 +1,13 @@
 [
   {
+    "id": 1797325075672,
+    "categoryId": "e-commerce",
+    "title": "Monolith Eyewear",
+    "description": "Architectural eyewear e-commerce platform with editorial storytelling.",
+    "image": "/assets/monolith-eyewear.jpg",
+    "isLong": true
+  },
+  {
     "id": 1797321771854,
     "categoryId": "corporate",
     "title": "Gemini_Generated_Image_1chuvw1chuvw1chu (1)",
