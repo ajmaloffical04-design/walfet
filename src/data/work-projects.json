@@ -48,19 +48,19 @@
     "isLong": true
   },
   {
-    "id": 19,
-    "categoryId": "corporate",
-    "title": "The Art of Documentary",
-    "description": "Online filmmaking academy & documentary course platform.",
-    "image": "/assets/work-aod.jpg",
-    "isLong": true
-  },
-  {
     "id": 21,
     "categoryId": "hospitality",
     "title": "zfit.",
     "description": "Athletic training, gear & AI biometrics platform.",
     "image": "/assets/work-zfit.jpg",
+    "isLong": true
+  },
+  {
+    "id": 19,
+    "categoryId": "corporate",
+    "title": "The Art of Documentary",
+    "description": "Online filmmaking academy & documentary course platform.",
+    "image": "/assets/work-aod.jpg",
     "isLong": true
   },
   {
