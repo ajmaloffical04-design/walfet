@@ -25,17 +25,7 @@ const CATEGORY_LABELS: Record<string, string> = {
   corporate: 'Corporate & SaaS Platform',
 };
 
-const MONOLITH_PROJECT: WorkProject = {
-  id: 11,
-  categoryId: 'e-commerce',
-  title: 'Monolith Eyewear',
-  description: 'Architectural eyewear e-commerce platform with editorial storytelling.',
-  image: '/assets/monolith-eyewear.jpg',
-  logo: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?w=100',
-  isLong: true,
-};
-
-const PROJECTS: WorkProject[] = [MONOLITH_PROJECT, ...(initialProjects as WorkProject[])];
+const PROJECTS: WorkProject[] = initialProjects as WorkProject[];
 
 function SlideMedia({
   slides,
@@ -62,11 +52,10 @@ function SlideMedia({
           key={src}
           src={src}
           alt={`${alt} ${i + 1}`}
-          className={`${interactive ? 'w-full h-auto block' : 'absolute inset-0 w-full h-full object-contain bg-white'} transition-opacity duration-500 ${
-            i === index
-              ? 'opacity-100 relative'
-              : 'opacity-0 pointer-events-none absolute inset-0'
-          }`}
+          className={`${interactive ? 'w-full h-auto block' : 'absolute inset-0 w-full h-full object-contain bg-white'} transition-opacity duration-500 ${i === index
+            ? 'opacity-100 relative'
+            : 'opacity-0 pointer-events-none absolute inset-0'
+            }`}
         />
       ))}
 
@@ -102,9 +91,8 @@ function SlideMedia({
           {slides.map((_, i) => (
             <span
               key={i}
-              className={`h-1.5 rounded-full transition-all ${
-                i === index ? 'w-4 bg-white' : 'w-1.5 bg-white/50'
-              }`}
+              className={`h-1.5 rounded-full transition-all ${i === index ? 'w-4 bg-white' : 'w-1.5 bg-white/50'
+                }`}
             />
           ))}
         </div>
@@ -150,8 +138,8 @@ export default function WorkGallery() {
                 ) : project.slides ? (
                   <SlideMedia slides={project.slides} alt={project.title} />
                 ) : (
-                  <img 
-                    src={project.image} 
+                  <img
+                    src={project.image}
                     alt={project.title}
                     className={`w-full ${project.isLong ? 'h-auto block md:absolute md:inset-0 md:h-full md:object-cover md:object-top md:hover:object-bottom transition-all duration-[6000ms] ease-linear' : 'absolute inset-0 h-full object-cover transition-opacity duration-300 group-hover:opacity-90'}`}
                   />
