@@ -25,7 +25,17 @@ const CATEGORY_LABELS: Record<string, string> = {
   corporate: 'Corporate & SaaS Platform',
 };
 
-const PROJECTS: WorkProject[] = initialProjects as WorkProject[];
+const MONOLITH_PROJECT: WorkProject = {
+  id: 11,
+  categoryId: 'e-commerce',
+  title: 'Monolith Eyewear',
+  description: 'Architectural eyewear e-commerce platform with editorial storytelling.',
+  image: '/assets/monolith-eyewear.jpg',
+  logo: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?w=100',
+  isLong: true,
+};
+
+const PROJECTS: WorkProject[] = [MONOLITH_PROJECT, ...(initialProjects as WorkProject[])];
 
 function SlideMedia({
   slides,
