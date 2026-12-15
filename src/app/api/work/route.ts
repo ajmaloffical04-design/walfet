@@ -121,7 +121,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Please select an image or video file." }, { status: 400 });
     }
 
-    const ext = path.extname(file.name) || ".jpg";
+    const extFromType = file.type.split("/")[1]?.replace("jpeg", "jpg").replace("svg+xml", "svg");
+    const ext = path.extname(file.name) || (extFromType ? `.${extFromType}` : ".jpg");
     const safeName = file.name
       .replace(ext, "")
       .toLowerCase()
@@ -175,6 +176,99 @@ export async function POST(req: NextRequest) {
   } catch (err) {
     return NextResponse.json(
       { error: err instanceof Error ? err.message : "Upload failed" },
+      { status: 500 }
+    );
+  }
+}
+
+export async function PUT(req: NextRequest) {
+  try {
+    const formData = await req.formData();
+    const id = Number(formData.get("id"));
+    if (!id) {
+      return NextResponse.json({ error: "Missing project id" }, { status: 400 });
+    }
+
+    const projects = await readProjects();
+    const index = projects.findIndex((p) => p.id === id);
+    if (index === -1) {
+      return NextResponse.json({ error: "Project not found" }, { status: 404 });
+    }
+
+    const existing = projects[index];
+    const file = formData.get("file") as File | null;
+    const title = ((formData.get("title") as string) ?? existing.title).trim() || existing.title;
+    const description =
+      ((formData.get("description") as string) ?? existing.description).trim() || existing.description;
+    const categoryId =
+      ((formData.get("categoryId") as string) ?? existing.categoryId).trim() || existing.categoryId;
+    const isLongRaw = formData.get("isLong");
+    const isLong = isLongRaw !== null ? isLongRaw === "true" : existing.isLong;
+
+    let image = existing.image;
+    let video = existing.video;
+
+    if (file && file.size > 0) {
+      const extFromType = file.type.split("/")[1]?.replace("jpeg", "jpg").replace("svg+xml", "svg");
+      const ext = path.extname(file.name) || (extFromType ? `.${extFromType}` : ".jpg");
+      const safeName = file.name
+        .replace(ext, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9-_]+/g, "-")
+        .slice(0, 40);
+      const filename = `work-${safeName || "item"}-${Date.now()}${ext}`;
+      const buffer = Buffer.from(await file.arrayBuffer());
+      const isVideo = file.type.startsWith("video/") || /\.(mp4|webm|mov)$/i.test(ext);
+
+      if (process.env.GITHUB_TOKEN) {
+        const result = await commitToGitHub(
+          `public/assets/${filename}`,
+          buffer.toString("base64"),
+          `admin: replace asset ${filename}`
+        );
+        if (!result.ok) {
+          return NextResponse.json(
+            { error: result.error || "Failed to upload replacement asset to GitHub." },
+            { status: 500 }
+          );
+        }
+      }
+
+      try {
+        await fs.mkdir(ASSETS_DIR, { recursive: true });
+        await fs.writeFile(path.join(ASSETS_DIR, filename), buffer);
+      } catch {
+        if (!process.env.GITHUB_TOKEN) {
+          return NextResponse.json(
+            { error: "Read-only filesystem on production. Add GITHUB_TOKEN in Vercel Environment Variables." },
+            { status: 500 }
+          );
+        }
+      }
+
+      image = isVideo ? "" : `/assets/${filename}`;
+      video = isVideo ? `/assets/${filename}` : undefined;
+    }
+
+    const updatedItem: WorkProjectItem = {
+      ...existing,
+      title,
+      description,
+      categoryId,
+      image,
+      ...(video ? { video } : {}),
+      isLong: video ? false : isLong,
+    };
+    if (!video) delete updatedItem.video;
+
+    const updated = [...projects];
+    updated[index] = updatedItem;
+    await saveProjects(updated, `admin: update work item ${title}`);
+
+    return NextResponse.json({ projects: updated, updated: updatedItem });
+  } catch (err) {
+    return NextResponse.json(
+      { error: err instanceof Error ? err.message : "Update failed" },
       { status: 500 }
     );
   }
