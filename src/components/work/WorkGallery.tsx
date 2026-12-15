@@ -102,9 +102,28 @@ function SlideMedia({
 }
 
 export default function WorkGallery() {
+  const [projects, setProjects] = useState<WorkProject[]>(PROJECTS);
   const [selectedProject, setSelectedProject] = useState<WorkProject | null>(null);
   const [inquiryMode, setInquiryMode] = useState<InquiryMode>(null);
   const [inquiryType, setInquiryType] = useState<string>("Web App");
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        const res = await fetch("/api/work", { cache: "no-store" });
+        const data = (await res.json()) as { projects?: WorkProject[] };
+        if (!cancelled && Array.isArray(data.projects)) {
+          setProjects(data.projects);
+        }
+      } catch {
+        // Keep initialProjects fallback
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const openProjectInquiry = (type: string) => {
     setSelectedProject(null);
@@ -117,7 +136,7 @@ export default function WorkGallery() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:p-12 lg:p-16">
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 sm:gap-y-12">
-          {PROJECTS.map((project) => (
+          {projects.map((project) => (
             <button
               type="button"
               key={project.id}

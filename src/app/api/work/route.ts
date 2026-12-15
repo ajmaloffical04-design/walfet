@@ -20,6 +20,29 @@ const GITHUB_REPO = "ajmaloffical04-design/walfet";
 const GITHUB_BRANCH = "main";
 
 async function readProjects(): Promise<WorkProjectItem[]> {
+  const token = process.env.GITHUB_TOKEN?.trim();
+  if (token) {
+    try {
+      const url = `https://api.github.com/repos/${GITHUB_REPO}/contents/src/data/work-projects.json?ref=${GITHUB_BRANCH}`;
+      const res = await fetch(url, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+          Accept: "application/vnd.github+json",
+          "User-Agent": "walfet-admin",
+        },
+        cache: "no-store",
+      });
+      if (res.ok) {
+        const json = (await res.json()) as { content?: string };
+        if (json.content) {
+          const decoded = Buffer.from(json.content, "base64").toString("utf-8");
+          return JSON.parse(decoded) as WorkProjectItem[];
+        }
+      }
+    } catch {
+      // Fallback to local file
+    }
+  }
   const raw = await fs.readFile(DATA_FILE, "utf-8");
   return JSON.parse(raw) as WorkProjectItem[];
 }

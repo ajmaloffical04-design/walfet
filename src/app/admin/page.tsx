@@ -540,9 +540,10 @@ export default function AdminPage() {
                           type="button"
                           onClick={() => openEditModal(item)}
                           title="Replace / Edit"
-                          className="p-1.5 rounded-md border border-gray-200 text-gray-700 hover:bg-gray-100 cursor-pointer"
+                          className="inline-flex items-center gap-1 px-2 py-1 rounded-md border border-gray-200 text-xs font-medium text-gray-800 hover:bg-gray-100 cursor-pointer"
                         >
-                          <Pencil className="w-3.5 h-3.5" />
+                          <RefreshCw className="w-3 h-3" />
+                          Replace
                         </button>
                         {assetSrc && (
                           <a
