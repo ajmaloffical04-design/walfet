@@ -16,19 +16,19 @@
     "isLong": true
   },
   {
-    "id": 25,
-    "categoryId": "hospitality",
-    "title": "Sukun Oasis",
-    "description": "Luxury desert sanctuary & hospitality booking platform.",
-    "image": "/assets/work-sukun-oasis.jpg",
-    "isLong": true
-  },
-  {
     "id": 23,
     "categoryId": "e-commerce",
     "title": "INTIME",
     "description": "Luxury watch & connected horology e-commerce platform.",
     "image": "/assets/work-intime.jpg",
+    "isLong": true
+  },
+  {
+    "id": 25,
+    "categoryId": "hospitality",
+    "title": "Sukun Oasis",
+    "description": "Luxury desert sanctuary & hospitality booking platform.",
+    "image": "/assets/work-sukun-oasis.jpg",
     "isLong": true
   },
   {
