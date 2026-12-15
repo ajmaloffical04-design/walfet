@@ -24,19 +24,19 @@
     "isLong": true
   },
   {
-    "id": 1797332394137,
-    "categoryId": "corporate",
-    "title": "Gemini_Generated_Image_90wfpl90wfpl90wf (1)",
-    "description": "Custom digital product by Walfet.",
-    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-gemini_generated_image_90wfpl90wfpl90wf--1797332392089.png",
-    "isLong": true
-  },
-  {
     "id": 25,
     "categoryId": "hospitality",
     "title": "Sukun Oasis",
     "description": "Luxury desert sanctuary & hospitality booking platform.",
     "image": "/assets/work-sukun-oasis.jpg",
+    "isLong": true
+  },
+  {
+    "id": 1797332394137,
+    "categoryId": "corporate",
+    "title": "Gemini_Generated_Image_90wfpl90wfpl90wf (1)",
+    "description": "Custom digital product by Walfet.",
+    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-gemini_generated_image_90wfpl90wfpl90wf--1797332392089.png",
     "isLong": true
   },
   {
