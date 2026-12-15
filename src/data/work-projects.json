@@ -40,19 +40,19 @@
     "isLong": true
   },
   {
-    "id": 1797329319065,
-    "categoryId": "corporate",
-    "title": "pasted-work-1797329271478",
-    "description": "Custom digital product by Walfet.",
-    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-pasted-work-1797329271478-1797329316457.png",
-    "isLong": true
-  },
-  {
     "id": 21,
     "categoryId": "hospitality",
     "title": "zfit.",
     "description": "Athletic training, gear & AI biometrics platform.",
     "image": "/assets/work-zfit.jpg",
+    "isLong": true
+  },
+  {
+    "id": 1797329319065,
+    "categoryId": "corporate",
+    "title": "pasted-work-1797329271478",
+    "description": "Custom digital product by Walfet.",
+    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-pasted-work-1797329271478-1797329316457.png",
     "isLong": true
   },
   {
