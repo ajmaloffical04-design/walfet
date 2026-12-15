@@ -181,14 +181,18 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    const assetUrl = process.env.GITHUB_TOKEN
+      ? `https://raw.githubusercontent.com/${GITHUB_REPO}/${GITHUB_BRANCH}/public/assets/${filename}`
+      : `/assets/${filename}`;
+
     const projects = await readProjects();
     const newItem: WorkProjectItem = {
       id: Date.now(),
       categoryId,
       title,
       description,
-      image: isVideo ? "" : `/assets/${filename}`,
-      ...(isVideo ? { video: `/assets/${filename}` } : {}),
+      image: isVideo ? "" : assetUrl,
+      ...(isVideo ? { video: assetUrl } : {}),
       isLong: isVideo ? false : isLong,
     };
 
@@ -269,8 +273,12 @@ export async function PUT(req: NextRequest) {
         }
       }
 
-      image = isVideo ? "" : `/assets/${filename}`;
-      video = isVideo ? `/assets/${filename}` : undefined;
+      const assetUrl = process.env.GITHUB_TOKEN
+        ? `https://raw.githubusercontent.com/${GITHUB_REPO}/${GITHUB_BRANCH}/public/assets/${filename}`
+        : `/assets/${filename}`;
+
+      image = isVideo ? "" : assetUrl;
+      video = isVideo ? assetUrl : undefined;
     }
 
     const updatedItem: WorkProjectItem = {
