@@ -33,19 +33,19 @@
     "isLong": true
   },
   {
-    "id": 1797509594162,
-    "categoryId": "corporate",
-    "title": "Gemini_Generated_Image_8590d0365584fd1f (1)",
-    "description": "Custom digital product by Walfet.",
-    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-gemini_generated_image_8590d0365584fd1f--1797509592189.png",
-    "isLong": true
-  },
-  {
     "id": 23,
     "categoryId": "e-commerce",
     "title": "INTIME",
     "description": "Luxury watch & connected horology e-commerce platform.",
     "image": "/assets/work-intime.jpg",
+    "isLong": true
+  },
+  {
+    "id": 1797509594162,
+    "categoryId": "corporate",
+    "title": "Gemini_Generated_Image_8590d0365584fd1f (1)",
+    "description": "Custom digital product by Walfet.",
+    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-gemini_generated_image_8590d0365584fd1f--1797509592189.png",
     "isLong": true
   },
   {
