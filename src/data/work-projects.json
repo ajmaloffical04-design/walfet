@@ -16,14 +16,6 @@
     "isLong": true
   },
   {
-    "id": 1797575411410,
-    "categoryId": "hospitality",
-    "title": "Logistics web",
-    "description": "Custom digital product by Walfet.",
-    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-0c2db35b-ef0b-4d5a-8e75-c9b77d5628b4-1--1797575409788.webp",
-    "isLong": true
-  },
-  {
     "id": 1797444445349,
     "categoryId": "corporate",
     "title": "screen-capture",
@@ -31,6 +23,14 @@
     "image": "",
     "video": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-screen-capture-1797444442815.webm",
     "isLong": false
+  },
+  {
+    "id": 1797575411410,
+    "categoryId": "hospitality",
+    "title": "Logistics web",
+    "description": "Custom digital product by Walfet.",
+    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-0c2db35b-ef0b-4d5a-8e75-c9b77d5628b4-1--1797575409788.webp",
+    "isLong": true
   },
   {
     "id": 1797335145302,
