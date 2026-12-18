@@ -1,5 +1,13 @@
 [
   {
+    "id": 1797575411410,
+    "categoryId": "hospitality",
+    "title": "Logistics web",
+    "description": "Custom digital product by Walfet.",
+    "image": "https://raw.githubusercontent.com/ajmaloffical04-design/walfet/main/public/assets/work-0c2db35b-ef0b-4d5a-8e75-c9b77d5628b4-1--1797575409788.webp",
+    "isLong": true
+  },
+  {
     "id": 1797325075672,
     "categoryId": "e-commerce",
     "title": "Monolith Eyewear",
